@@ -30,6 +30,8 @@ Ashish Sharma
 ![](https://github.com/Cbmunns/Traffic_Sign_Recognition/blob/master/Screenshots/Increment%202/inc_2_4.PNG)
 ![](https://github.com/Cbmunns/Traffic_Sign_Recognition/blob/master/Screenshots/Increment%202/inc_2_5.PNG)
 ![](https://github.com/Cbmunns/Traffic_Sign_Recognition/blob/master/Screenshots/Increment%202/inc_2_6.PNG)
+# Improvement from the previous increment
+# Important code snippets from the project
 # Work Sharing - Please add what you worked on
 * Chris Munns - Research, Coding, Testing
 * Elizabeth Nastoff - Research, Testing, Powerpoint presentation
@@ -39,6 +41,10 @@ Ashish Sharma
 * Varying levels of experience with Machine Learning
 # Github Link
 https://github.com/Cbmunns/Traffic_Sign_Recognition
+# Video link 
+* https://drive.google.com/file/d/1D2BddJbnuqa2qZvM8tZta_w-uyN1julf/view?usp=sharing 
+# Presentation link
+* https://docs.google.com/presentation/d/1QZ9vANZer1VsEo5jipuyhZ7oU9eCllO0Tyu4rSdc3VQ/edit?usp=sharing 
 # References
 https://data-flair.training/blogs/python-project-traffic-signs-recognition/  
 
